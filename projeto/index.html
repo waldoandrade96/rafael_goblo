@@ -1,0 +1,82 @@
+<html>
+    <head>
+        <title>Globo</title>
+        <style>
+            .barra {
+            background: #c40000;
+            color: white;
+            padding: 10px;
+            display: flex;
+            gap: 30px;
+            font-weight: bold;
+            width: 32%;
+            position: relative;
+            padding-left: 15px;
+            }
+            .img{
+                width: 33%;
+                display: flex;
+            }
+            .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            width: 33%;
+            }
+
+            .card h4 {
+            color: #dd0101;
+            font-size: 20px;
+            margin: 4px 0;
+            }
+
+            .card p {
+            color: #555;
+            font-size: 18px;
+            position: relative;
+            padding-left: 10px;
+            margin: 8px 0;
+            }
+
+            .card p::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #c40000;
+            }
+        
+        </style>
+    </head>
+
+    <body>
+            <div class="img">
+                <img src="trump.png">
+            </div>
+
+        <div class="barra">
+            <span>• Israel ataca reunião que definiria o novo líder do Irã, diz jornal &nbsp;&nbsp; </span>
+            <span>• Agência: estrondos são ouvidos em Dubai, Abu Dhabi e Doha; SIGA &nbsp;&nbsp;</span>
+            <span>• General do Irã ameaça centros econômicos do Oriente Médio</span>
+        </br>
+        </div>
+
+        <div class="grid">
+                <div class="card">
+                <img src="2.png">
+                <h4>Multidão no Irã vai a funeral de crianças; ONU pede apuração</h4>
+                <p>Escalada nuclear pode ser fatal, diz especialista</p>
+                </div>
+            <div class="card">
+                <img src="3.png">
+                <h4>Trump ameaça usar bases da Espanha sem autorização</h4>
+                <p>O que está por trás do conflito entre EUA e Irã?</p>
+            </div>
+
+            <div class="card">
+                <img src="4.png">
+                <h4>Valores da guerra: drones de US$ 20 mil x mísseis de US$ 4 mi</h4>
+                <p>Emirados criam corredor de segurança para voos</p>
+            </div>
+        </div>
+    </body>
+</html>
